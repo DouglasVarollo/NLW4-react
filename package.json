@@ -8,8 +8,8 @@
     "start": "next start"
   },
   "dependencies": {
-    "js-cookie": "^2.2.1",
-    "next": "15.5.29",
+    "js-cookie": "^3.0.7",
+    "next": "10.0.7",
     "react": "17.0.1",
     "react-dom": "17.0.1"
   },
